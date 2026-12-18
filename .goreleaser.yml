@@ -1,0 +1,33 @@
+version: 2
+
+builds:
+  - main: ./cmd/aws-rds-metrics
+    # Sensu Go assets expect executables under bin/ at the archive root.
+    binary: bin/aws-rds-metrics
+    env:
+      - CGO_ENABLED=0
+    ldflags:
+      - >-
+        -s -w
+        -X github.com/sensu/sensu-plugin-sdk/version.version={{ .Version }}
+        -X github.com/sensu/sensu-plugin-sdk/version.commit={{ .Commit }}
+        -X github.com/sensu/sensu-plugin-sdk/version.date={{ .Date }}
+    goos:
+      - linux
+      - darwin
+      - windows
+    goarch:
+      - amd64
+      - arm64
+
+archives:
+  - formats:
+      - tar.gz
+    name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+    files:
+      - LICENSE
+      - README.md
+
+checksum:
+  name_template: "{{ .ProjectName }}_{{ .Version }}_sha512-checksums.txt"
+  algorithm: sha512
