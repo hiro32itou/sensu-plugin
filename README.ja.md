@@ -3,6 +3,9 @@ sensu-plugin
 
 [English](README.md) | 日本語
 
+> このリポジトリは 2014 年 12 月に作成したもので、2026-12-18 に作り直しました。
+> GitHub に表示される作成日は作り直した日付です。
+
 [Sensu Go](https://sensu.io/) 向けのチェックプラグインです。
 
 ## aws-rds-metrics

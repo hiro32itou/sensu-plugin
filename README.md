@@ -3,6 +3,9 @@ sensu-plugin
 
 English | [日本語](README.ja.md)
 
+> This repository was originally created in December 2014 and was recreated on 2026-12-18.
+> The creation date shown on GitHub is the date of the recreation.
+
 Check plugins for [Sensu Go](https://sensu.io/).
 
 ## aws-rds-metrics
