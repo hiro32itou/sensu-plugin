@@ -1,0 +1,3 @@
+/bin/aws-rds-metrics
+/dist/
+Gemfile.lock
